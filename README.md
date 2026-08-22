@@ -1,1 +1,1 @@
-# Azure devops lab
+# Azure DevOps Terraform lab
